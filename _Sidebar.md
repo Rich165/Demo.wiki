@@ -1,3 +1,3 @@
-:rocket: 
-:+1: 
-:laughing: 
+:rocket: <br>
+:+1: <br>
+:laughing: <br>
